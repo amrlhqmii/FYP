@@ -1,0 +1,90 @@
+{
+  "expo": {
+    "name": "KelantanLingo",
+    "slug": "KelantanLingo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon/icon.png",
+    "scheme": "myapp",
+    "sdkVersion": "53.0.0",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "newArchEnabled": false
+    },
+    "splash": {
+      "image": "./assets/icon/icon.png",
+      "resizeMode": "cover",
+      "backgroundColor": "#921A40"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon/icon.png",
+        "backgroundColor": "#fffff"
+      },
+      "package": "com.amrlhqmii.KelantanLingo",
+      "softwareKeyboardLayoutMode": "pan",
+      "permissions": [
+        "android.permission.INTERNET",
+        "android.permission.ACCESS_NETWORK_STATE",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "READ_MEDIA_IMAGES"
+      ],
+      "googleServicesFile": "./google-services.json",
+      "newArchEnabled": false
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/favicon.png",
+      "build": {
+        "babel": {
+          "include": [
+            "@firebase/auth"
+          ]
+        }
+      }
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/icon/splash-icon.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#921A40",
+          "dark": {
+            "image": "./assets/icon/splash-icon.png",
+            "backgroundColor": "#000000"
+          },
+          "imageWidth": 200
+        }
+      ],
+      "expo-font",
+      "sentry-expo",
+      "expo-audio",
+      "expo-web-browser"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "updates": {
+      "enabled": true,
+      "fallbackToCacheTimeout": 0,
+      "url": "https://u.expo.dev/09625b70-aed2-43e4-adff-0ac3f9f15a63"
+    },
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "09625b70-aed2-43e4-adff-0ac3f9f15a63"
+      }
+    },
+    "runtimeVersion": "1.0.0",
+    "androidStatusBar": {
+      "backgroundColor": "#000000"
+    }
+  }
+}
